@@ -5,9 +5,7 @@ It helps with the efficiency and costs of training an AI. This is achieved by lo
 ## Tools used
 Power BI, Power Query, Excel
 ## Key insights
----
 AI 5 was the most successful because it has the highest Sum of Score per compute. This shows that it is better to have the highest number of AI in a set and the lowest sum of cycles per AI cloning. Which is because that was what went into AI 5 and it is the best example of what was described.
----
 ## Dashboard Screenshots
 ---
 - input data chart on Power BI Dashboard
